@@ -1,0 +1,76 @@
+{
+  "promotions": [
+    {
+      "service": "electric",
+      "title": "โปรโมชั่นไฟฟ้า 1",
+      "description": "ตรวจเช็กระบบไฟฟ้าประจำปี ฟรี + แนะนำแก้ไข",
+      "image": "images/promo-electric-1.jpg"
+    },
+    {
+      "service": "electric",
+      "title": "โปรโมชั่นไฟฟ้า 2",
+      "description": "เดินสายไฟใหม่ทั้งห้อง ลด 15% ถึงสิ้นเดือน",
+      "image": "images/promo-electric-2.jpg"
+    },
+    {
+      "service": "satellite",
+      "title": "โปรโมชั่นจานดาวเทียม 1",
+      "description": "ติดจานดาวเทียมใหม่ + จูนสัญญาณฟรี",
+      "image": "images/promo-satellite-1.jpg"
+    },
+    {
+      "service": "satellite",
+      "title": "โปรโมชั่นจานดาวเทียม 2",
+      "description": "แก้ไขสัญญาณกระตุก ฟรีค่าตรวจเช็ก",
+      "image": "images/promo-satellite-2.jpg"
+    },
+    {
+      "service": "cctv",
+      "title": "โปรโมชั่นกล้องวงจรปิด 1",
+      "description": "ติดตั้ง 4 กล้อง + เครื่องบันทึก ลด 20%",
+      "image": "images/promo-cctv-1.jpg"
+    },
+    {
+      "service": "cctv",
+      "title": "โปรโมชั่นกล้องวงจรปิด 2",
+      "description": "ล้างกล้องวงจรปิด ทุกตัว ราคาเดียว",
+      "image": "images/promo-cctv-2.jpg"
+    },
+    {
+      "service": "aircon",
+      "title": "โปรโมชั่นแอร์บ้าน 1",
+      "description": "ล้างแอร์ ทั้งบ้าน ลด 25% โปรโมชั่นเดือนนี้",
+      "image": "images/promo-aircon-1.jpg"
+    },
+    {
+      "service": "aircon",
+      "title": "โปรโมชั่นแอร์บ้าน 2",
+      "description": "ติดแอร์ใหม่ ฟรี! ติดตั้ง + ทดสอบ",
+      "image": "images/promo-aircon-2.jpg"
+    },
+    {
+      "service": "autodoor",
+      "title": "โปรโมชั่นประตูอัตโนมัติ 1",
+      "description": "ติดมอเตอร์ประตูรั้ว + เซนเซอร์ ลด 18%",
+      "image": "images/promo-autodoor-1.jpg"
+    },
+    {
+      "service": "autodoor",
+      "title": "โปรโมชั่นประตูอัตโนมัติ 2",
+      "description": "ซ่อมประตูติดขัด ฟรีค่าเดินทาง + ตรวจเช็ก",
+      "image": "images/promo-autodoor-2.jpg"
+    },
+    {
+      "service": "keycard",
+      "title": "โปรโมชั่นคีย์การ์ด 1",
+      "description": "ติดระบบล็อกประตูคีย์การ์ด ลด 22% ปิดวันนี้",
+      "image": "images/promo-keycard-1.jpg"
+    },
+    {
+      "service": "keycard",
+      "title": "โปรโมชั่นคีย์การ์ด 2",
+      "description": "เพิ่มสิทธิ์บัตร / ปิดบัตรหาย ฟรี",
+      "image": "images/promo-keycard-2.jpg"
+    }
+  ]
+}
